@@ -478,16 +478,16 @@ mod tests {
         // GIGI's own domain always gets wss, independent of api-server.
         Config::set_option("api-server".to_string(), "".to_string());
         assert_eq!(
-            check_ws("rustdesk.gigisquad.com:21115"),
-            "wss://rustdesk.gigisquad.com/ws/id"
+            check_ws("rustdesk.hellogigi.app:21115"),
+            "wss://rustdesk.hellogigi.app/ws/id"
         );
         assert_eq!(
-            check_ws("rustdesk.gigisquad.com:21116"),
-            "wss://rustdesk.gigisquad.com/ws/id"
+            check_ws("rustdesk.hellogigi.app:21116"),
+            "wss://rustdesk.hellogigi.app/ws/id"
         );
         assert_eq!(
-            check_ws("rustdesk.gigisquad.com:21117"),
-            "wss://rustdesk.gigisquad.com/ws/relay"
+            check_ws("rustdesk.hellogigi.app:21117"),
+            "wss://rustdesk.hellogigi.app/ws/relay"
         );
     }
 }

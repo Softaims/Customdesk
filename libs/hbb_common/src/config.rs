@@ -120,9 +120,9 @@ const CHARS: &[char] = &[
 // production are two independent relays with two independent WSS domains,
 // see docs/infra/plan/domain-change.md.
 #[cfg(feature = "env_production")]
-pub const GIGI_WS_DOMAIN: &str = "rustdesk.gigisquad.com";
+pub const GIGI_WS_DOMAIN: &str = "rustdesk.hellogigi.app";
 #[cfg(not(feature = "env_production"))]
-pub const GIGI_WS_DOMAIN: &str = "staging.rustdesk.gigisquad.com";
+pub const GIGI_WS_DOMAIN: &str = "staging.rustdesk.hellogigi.app";
 
 // Which relay a build points at is picked at compile time via the `env_production`
 // Cargo feature (see build-gigidesk.sh / build-gigidesk-windows.ps1 `<env>` arg) —
